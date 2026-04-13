@@ -1,0 +1,6 @@
+CFDBench Data-Driven PINN -- ReLoBRaLo本地分析报告
+==================================================
+Cd mean  = 1.5187   (ref ~1.33)
+Cl_rms   = 1.3750   (ref ~0.5)
+St       = 0.1755   (ref ~0.164)
+v_max    = 0.0103

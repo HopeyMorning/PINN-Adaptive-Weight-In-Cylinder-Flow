@@ -1,0 +1,5 @@
+PINN Analysis Report (Re=100)
+---------------------------
+Drag Coefficient (Cd): 0.0180
+Strouhal Number (St): 0.0664
+Separation Angle: 196.95 degrees
